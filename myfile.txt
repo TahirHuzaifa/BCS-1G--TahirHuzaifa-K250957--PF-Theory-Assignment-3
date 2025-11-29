@@ -1,0 +1,3 @@
+Inserted in middle
+This is a test
+Third line
